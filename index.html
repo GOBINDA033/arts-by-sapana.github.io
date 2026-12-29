@@ -677,7 +677,7 @@ const SETTINGS = {
  razorpayLink: "https://rzp.io/l/YOUR-PAYMENT-LINK",
 
  // Apne logo ka image URL yahan lagana
- logo: ""
+ logo: "https://static.vecteezy.com/system/resources/previews/020/617/435/non_2x/abs-letter-logo-design-in-illustration-logo-calligraphy-designs-for-logo-poster-invitation-etc-vector.jpg"
 };
 
 
@@ -1138,21 +1138,21 @@ async function copyUPI(){
    37. RAZORPAY PAYMENT FUNCTION
 ========================================= */
 
-function payRazorpay(){
+///function payRazorpay(){
 
  // Check karna ki actual Razorpay link add hai ya nahi
- if(SETTINGS.razorpayLink.includes("YOUR-PAYMENT-LINK")){
+ ///if(SETTINGS.razorpayLink.includes("YOUR-PAYMENT-LINK")){
 
-  alert("Please add your real Razorpay payment link.");
+  ///alert("Please add your real Razorpay payment link.");
 
-  return;
+  ///return;
 
- }
+ ///}
 
  // Razorpay payment page open karna
- window.open(SETTINGS.razorpayLink,"_blank");
+ ///window.open(SETTINGS.razorpayLink,"_blank");
 
-}
+///}
 
 
 /* =========================================
