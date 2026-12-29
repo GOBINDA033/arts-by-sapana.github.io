@@ -19,10 +19,6 @@
  --cream:#fff8ed;
  --pink:#f4e5e4;
 }
-   #dev{
-      color:white;
-   }
-   
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{
@@ -361,9 +357,9 @@ footer ul{list-style:none}
  <div class="container navbar">
 
   <a href="#home" class="brand">
-     
    <!-- Yahan apna logo image laga sakte ho -->
-   <div class="logo" id="logoBox"><div></div>
+   <div class="logo" id="logoBox">ASB</div>
+   <div>
     <h2>ArtsBySapna</h2>
     <small>PREMIUM MEHNDI STUDIO</small>
    </div>
@@ -415,7 +411,7 @@ footer ul{list-style:none}
    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=85" alt="Mehndi artistry">
   </div>
   <div class="intro-text">
-   <span class="hero-tag">WELCOME TO ARTSBYSAPANA</span>
+   <span class="hero-tag">WELCOME TO ARTSBYSAPNA</span>
    <h2>Where Tradition Meets Creativity</h2>
    <p>
     At ArtsBySapna, every design is created with love,
@@ -586,7 +582,7 @@ footer ul{list-style:none}
    <div class="qr-panel">
     <h3>Scan & Pay</h3>
     <p>Scan this QR code using any supported UPI payment app.</p>
-    <img class="payment-qr" src="pyment.jpeg" alt="ArtsBySapna UPI payment QR code">
+    <img class="payment-qr" src="/logo/payment/pyment.jpeg" alt="ArtsBySapna UPI payment QR code">
     <strong class="qr-upi-label">9996172934@ptaxis</strong>
    </div>
   </div>
@@ -618,14 +614,14 @@ footer ul{list-style:none}
    <div>
     <h3>Contact</h3>
     <p>WhatsApp: Contact for booking</p>
-    <p>Instagram: ArtsBySapana</p>
+    <p>Instagram: ArtsBySapna</p>
     <p>Location: Gulab Nagar , jagadhri ,Yamunanagar</p>
    </div>
   </div>
 
   <div class="copyright">
-     <h2 id="dev"> Developed  By  Gobinda Rawat</h2>
-     <br>
+   <h2> Developed by  Gobinda Rawat </h2>
+   <br>
    © 2027 ArtsBySapna. All Rights Reserved.
    <br>Designed with ♥ for beautiful mehndi artistry.
   </div>
@@ -682,7 +678,8 @@ const SETTINGS = {
  razorpayLink: "https://rzp.io/l/YOUR-PAYMENT-LINK",
 
  // Apne logo ka image URL yahan lagana
- logo: " " } ;
+ logo: ""
+};
 
 
 /* =========================================
@@ -723,31 +720,31 @@ const categories = [
 ];
 
 const designData = [
-   { id: 1, category: 'Arabic Mehndi', title: 'Arabic Floral Trail', image: 'https://images.pexels.com/photos/27151466/pexels-photo-27151466.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this arabic floral trail from our Arabic Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
-   { id: 2, category: 'Arabic Mehndi', title: 'Bold Paisley Flow', image: 'https://images.pexels.com/photos/29092945/pexels-photo-29092945.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this bold paisley flow from our Arabic Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
-   { id: 3, category: 'Arabic Mehndi', title: 'Diagonal Leaf Pattern', image: 'https://images.pexels.com/photos/5602770/pexels-photo-5602770.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this diagonal leaf pattern from our Arabic Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
-   { id: 4, category: 'Arabic Mehndi', title: 'Arabic Rose Vine', image: 'https://images.pexels.com/photos/5309023/pexels-photo-5309023.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this arabic rose vine from our Arabic Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
-   { id: 5, category: 'Arabic Mehndi', title: 'Gulf Style Motifs', image: 'https://images.pexels.com/photos/36834143/pexels-photo-36834143.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this gulf style motifs from our Arabic Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
-   { id: 6, category: 'Bridal Mehndi', title: 'Royal Full-Hand Bridal', image: 'https://images.pexels.com/photos/29169303/pexels-photo-29169303.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this royal full-hand bridal from our Bridal Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
-   { id: 7, category: 'Bridal Mehndi', title: 'Intricate Wedding Hands', image: 'https://images.pexels.com/photos/38147796/pexels-photo-38147796.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this intricate wedding hands from our Bridal Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
-   { id: 8, category: 'Bridal Mehndi', title: 'Bridal Arm Artistry', image: 'https://images.pexels.com/photos/35490959/pexels-photo-35490959.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this bridal arm artistry from our Bridal Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
-   { id: 9, category: 'Bridal Mehndi', title: 'Traditional Bride Mehndi', image: 'https://images.pexels.com/photos/35500957/pexels-photo-35500957.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this traditional bride mehndi from our Bridal Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
-   { id: 10, category: 'Bridal Mehndi', title: 'Elegant Wedding Henna', image: 'https://images.pexels.com/photos/36822652/pexels-photo-36822652.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this elegant wedding henna from our Bridal Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
-   { id: 11, category: 'Jewellery Mehndi', title: 'Haathphool Mehndi', image: 'https://images.pexels.com/photos/29822912/pexels-photo-29822912.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this haathphool mehndi from our Jewellery Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
-   { id: 12, category: 'Jewellery Mehndi', title: 'Ring Chain Pattern', image: 'https://images.pexels.com/photos/33557600/pexels-photo-33557600.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this ring chain pattern from our Jewellery Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
-   { id: 13, category: 'Jewellery Mehndi', title: 'Bracelet Style Mehndi', image: 'https://images.pexels.com/photos/31469724/pexels-photo-31469724.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this bracelet style mehndi from our Jewellery Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
-   { id: 14, category: 'Jewellery Mehndi', title: 'Gold Ring Mehndi', image: 'https://images.pexels.com/photos/34154432/pexels-photo-34154432.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this gold ring mehndi from our Jewellery Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
-   { id: 15, category: 'Jewellery Mehndi', title: 'Jewellery Fusion Art', image: 'https://images.pexels.com/photos/37236497/pexels-photo-37236497.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this jewellery fusion art from our Jewellery Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
-   { id: 16, category: 'Mandala Mehndi', title: 'Circular Lotus Mandala', image: 'https://images.pexels.com/photos/40519157/pexels-photo-40519157.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this circular lotus mandala from our Mandala Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
-   { id: 17, category: 'Mandala Mehndi', title: 'Bold Palm Mandala', image: 'https://images.pexels.com/photos/33452609/pexels-photo-33452609.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this bold palm mandala from our Mandala Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
-   { id: 18, category: 'Mandala Mehndi', title: 'Layered Floral Mandala', image: 'https://images.pexels.com/photos/36581308/pexels-photo-36581308.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this layered floral mandala from our Mandala Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
-   { id: 19, category: 'Mandala Mehndi', title: 'Geometric Mandala Art', image: 'https://images.pexels.com/photos/18380548/pexels-photo-18380548.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this geometric mandala art from our Mandala Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
-   { id: 20, category: 'Mandala Mehndi', title: 'Wrist Mandala Motif', image: 'https://images.pexels.com/photos/38147800/pexels-photo-38147800.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this wrist mandala motif from our Mandala Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
-   { id: 21, category: 'Simple Mehndi', title: 'Minimal Floral Vine', image: 'https://images.pexels.com/photos/12584788/pexels-photo-12584788.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this minimal floral vine from our Simple Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
-   { id: 22, category: 'Simple Mehndi', title: 'Easy Finger Trail', image: 'https://images.pexels.com/photos/5602782/pexels-photo-5602782.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this easy finger trail from our Simple Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
-   { id: 23, category: 'Simple Mehndi', title: 'Small Palm Flower', image: 'https://images.pexels.com/photos/12872538/pexels-photo-12872538.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this small palm flower from our Simple Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
-   { id: 24, category: 'Simple Mehndi', title: 'Delicate Backhand', image: 'https://images.pexels.com/photos/12606670/pexels-photo-12606670.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this delicate backhand from our Simple Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
-   { id: 25, category: 'Simple Mehndi', title: 'Minimal Leaf Pattern', image: 'https://images.pexels.com/photos/29169324/pexels-photo-29169324.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this minimal leaf pattern from our Simple Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" }
+  { id: 1, category: 'Arabic Mehndi', title: 'Arabic Floral Trail', image: 'https://images.pexels.com/photos/27151466/pexels-photo-27151466.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this arabic floral trail from our Arabic Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+  { id: 2, category: 'Arabic Mehndi', title: 'Bold Paisley Flow', image: 'https://images.pexels.com/photos/29092945/pexels-photo-29092945.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this bold paisley flow from our Arabic Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+  { id: 3, category: 'Arabic Mehndi', title: 'Diagonal Leaf Pattern', image: 'https://images.pexels.com/photos/5602770/pexels-photo-5602770.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this diagonal leaf pattern from our Arabic Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+  { id: 4, category: 'Arabic Mehndi', title: 'Arabic Rose Vine', image: 'https://images.pexels.com/photos/5309023/pexels-photo-5309023.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this arabic rose vine from our Arabic Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+  { id: 5, category: 'Arabic Mehndi', title: 'Gulf Style Motifs', image: 'https://images.pexels.com/photos/36834143/pexels-photo-36834143.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this gulf style motifs from our Arabic Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+  { id: 6, category: 'Bridal Mehndi', title: 'Royal Full-Hand Bridal', image: 'https://images.pexels.com/photos/29169303/pexels-photo-29169303.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this royal full-hand bridal from our Bridal Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+  { id: 7, category: 'Bridal Mehndi', title: 'Intricate Wedding Hands', image: 'https://images.pexels.com/photos/38147796/pexels-photo-38147796.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this intricate wedding hands from our Bridal Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+  { id: 8, category: 'Bridal Mehndi', title: 'Bridal Arm Artistry', image: 'https://images.pexels.com/photos/35490959/pexels-photo-35490959.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this bridal arm artistry from our Bridal Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+  { id: 9, category: 'Bridal Mehndi', title: 'Traditional Bride Mehndi', image: 'https://images.pexels.com/photos/35500957/pexels-photo-35500957.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this traditional bride mehndi from our Bridal Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+  { id: 10, category: 'Bridal Mehndi', title: 'Elegant Wedding Henna', image: 'https://images.pexels.com/photos/36822652/pexels-photo-36822652.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this elegant wedding henna from our Bridal Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+  { id: 11, category: 'Jewellery Mehndi', title: 'Haathphool Mehndi', image: 'https://images.pexels.com/photos/29822912/pexels-photo-29822912.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this haathphool mehndi from our Jewellery Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+  { id: 12, category: 'Jewellery Mehndi', title: 'Ring Chain Pattern', image: 'https://images.pexels.com/photos/33557600/pexels-photo-33557600.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this ring chain pattern from our Jewellery Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+  { id: 13, category: 'Jewellery Mehndi', title: 'Bracelet Style Mehndi', image: 'https://images.pexels.com/photos/31469724/pexels-photo-31469724.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this bracelet style mehndi from our Jewellery Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+  { id: 14, category: 'Jewellery Mehndi', title: 'Gold Ring Mehndi', image: 'https://images.pexels.com/photos/34154432/pexels-photo-34154432.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this gold ring mehndi from our Jewellery Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+  { id: 15, category: 'Jewellery Mehndi', title: 'Jewellery Fusion Art', image: 'https://images.pexels.com/photos/37236497/pexels-photo-37236497.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this jewellery fusion art from our Jewellery Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+  { id: 16, category: 'Mandala Mehndi', title: 'Circular Lotus Mandala', image: 'https://images.pexels.com/photos/40519157/pexels-photo-40519157.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this circular lotus mandala from our Mandala Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+  { id: 17, category: 'Mandala Mehndi', title: 'Bold Palm Mandala', image: 'https://images.pexels.com/photos/33452609/pexels-photo-33452609.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this bold palm mandala from our Mandala Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+  { id: 18, category: 'Mandala Mehndi', title: 'Layered Floral Mandala', image: 'https://images.pexels.com/photos/36581308/pexels-photo-36581308.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this layered floral mandala from our Mandala Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+  { id: 19, category: 'Mandala Mehndi', title: 'Geometric Mandala Art', image: 'https://images.pexels.com/photos/18380548/pexels-photo-18380548.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this geometric mandala art from our Mandala Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+  { id: 20, category: 'Mandala Mehndi', title: 'Wrist Mandala Motif', image: 'https://images.pexels.com/photos/38147800/pexels-photo-38147800.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this wrist mandala motif from our Mandala Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+  { id: 21, category: 'Simple Mehndi', title: 'Minimal Floral Vine', image: 'https://images.pexels.com/photos/12584788/pexels-photo-12584788.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this minimal floral vine from our Simple Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+  { id: 22, category: 'Simple Mehndi', title: 'Easy Finger Trail', image: 'https://images.pexels.com/photos/5602782/pexels-photo-5602782.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this easy finger trail from our Simple Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+  { id: 23, category: 'Simple Mehndi', title: 'Small Palm Flower', image: 'https://images.pexels.com/photos/12872538/pexels-photo-12872538.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this small palm flower from our Simple Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+  { id: 24, category: 'Simple Mehndi', title: 'Delicate Backhand', image: 'https://images.pexels.com/photos/12606670/pexels-photo-12606670.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this delicate backhand from our Simple Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+  { id: 25, category: 'Simple Mehndi', title: 'Minimal Leaf Pattern', image: 'https://images.pexels.com/photos/29169324/pexels-photo-29169324.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this minimal leaf pattern from our Simple Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
 ];
 
 // Current selected filter aur design
