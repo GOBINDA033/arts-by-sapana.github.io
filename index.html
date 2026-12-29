@@ -1,0 +1,1171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ArtsBySapana | Premium Mehndi Studio</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* =====================================
+   1. WEBSITE COLORS AND BASIC SETTINGS
+===================================== */
+:root{
+ --wine:#65152e;
+ --dark:#260d18;
+ --gold:#d6ad65;
+ --cream:#fff8ed;
+ --pink:#f4e5e4;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ font-family:Poppins,sans-serif;
+ background:var(--cream);
+ color:#301722;
+}
+a{text-decoration:none;color:inherit}
+button{cursor:pointer;font-family:inherit}
+img{width:100%;display:block;object-fit:cover}
+.container{width:min(1160px,92%);margin:auto}
+.section{padding:80px 0}
+.section-title{text-align:center;margin-bottom:35px}
+.section-title span{color:var(--wine);letter-spacing:4px;font-size:11px}
+.section-title h2{
+ font:700 clamp(30px,5vw,45px) 'Playfair Display';
+ margin:12px 0;color:var(--dark)
+}
+.section-title p{font-size:12px;color:#876d73}
+
+/* =====================================
+   2. NAVIGATION BAR
+===================================== */
+header{
+ position:sticky;top:0;z-index:1000;
+ background:#fff9f0ed;backdrop-filter:blur(15px);
+ border-bottom:1px solid #eadbc9;
+}
+.navbar{
+ min-height:80px;display:flex;
+ align-items:center;justify-content:space-between;gap:12px
+}
+.brand{display:flex;align-items:center;gap:10px}
+.logo{
+ width:48px;height:48px;border:1px dashed var(--gold);
+ border-radius:50%;display:grid;place-items:center;
+ color:var(--wine);font-size:19px;overflow:hidden;background:white;
+}
+.logo img{height:100%}
+.brand h2{font:700 23px 'Playfair Display';color:var(--wine)}
+.brand small{font-size:9px;letter-spacing:2px;color:#987d76}
+.nav-links{display:flex;align-items:center;gap:20px}
+.nav-links a{font-size:12px;transition:.3s}
+.nav-links a:hover{color:var(--wine)}
+.nav-btn,.primary-btn{
+ background:var(--wine);color:white;padding:13px 20px;
+ border:0;border-radius:30px;font-size:12px;transition:.3s;
+}
+.nav-btn:hover,.primary-btn:hover{background:var(--gold);color:var(--dark)}
+.menu-toggle{display:none;border:0;background:none;font-size:27px;color:var(--wine)}
+
+/* =====================================
+   3. HERO SECTION
+===================================== */
+.hero{
+ min-height:590px;display:flex;align-items:center;
+ background:linear-gradient(100deg,#210a19ed,#3e112d88),
+ url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1800&q=85') center/cover;
+ color:white;
+}
+.hero-content{max-width:650px;padding:90px 0}
+.hero-tag{color:var(--gold);letter-spacing:4px;font-size:11px}
+.hero h1{
+ font:700 clamp(45px,7vw,76px) 'Playfair Display';
+ line-height:1.12;margin:20px 0
+}
+.hero h1 em{color:var(--gold)}
+.hero p{font-size:13px;line-height:2;color:#f2dfe1}
+.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}
+.outline-btn{
+ border:1px solid var(--gold);padding:13px 20px;
+ border-radius:30px;color:white;font-size:12px
+}
+
+/* =====================================
+   4. ABOUT SECTION
+===================================== */
+.intro-grid{
+ display:grid;grid-template-columns:1fr 1fr;
+ gap:45px;align-items:center
+}
+.intro-image img{height:400px;border-radius:150px 150px 12px 12px}
+.intro-text h2{
+ font:700 40px 'Playfair Display';
+ color:var(--wine);margin:15px 0
+}
+.intro-text p{font-size:13px;line-height:2;color:#826b6c}
+.stats{display:flex;gap:28px;margin-top:25px}
+.stats strong{display:block;font:700 26px 'Playfair Display';color:var(--wine)}
+.stats span{font-size:10px;color:#8d7373}
+
+/* =====================================
+   5. CATEGORY CARDS
+===================================== */
+.category-grid{
+ display:grid;grid-template-columns:repeat(5,1fr);gap:15px
+}
+.category-card{
+ background:white;border-radius:14px;overflow:hidden;
+ cursor:pointer;box-shadow:0 8px 25px #4b1a1710;
+ transition:.3s;border:1px solid #f0e2d5
+}
+.category-card:hover{transform:translateY(-8px)}
+.category-card img{height:180px;transition:.4s}
+.category-card:hover img{transform:scale(1.06)}
+.category-card h3{
+ font:600 17px 'Playfair Display';
+ padding:13px 12px 3px;color:var(--wine)
+}
+.category-card p{padding:0 12px 15px;color:#9a8080;font-size:10px}
+
+/* =====================================
+   6. GALLERY AND FILTER BUTTONS
+===================================== */
+.gallery-section{background:#f7eeea}
+.filters{
+ display:flex;gap:9px;justify-content:center;
+ flex-wrap:wrap;margin:25px 0
+}
+.filter-btn{
+ padding:10px 15px;border-radius:25px;
+ border:1px solid #ddc5bb;background:white;
+ color:var(--wine);font-size:11px
+}
+.filter-btn.active,.filter-btn:hover{background:var(--wine);color:white}
+.search-box{
+ display:block;width:min(400px,100%);margin:0 auto 25px;
+ padding:13px 18px;border:1px solid #ddc5bb;
+ border-radius:30px;outline:none
+}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.design-card{
+ background:white;border-radius:14px;overflow:hidden;
+ box-shadow:0 5px 25px #3e162010;transition:.3s
+}
+.design-card:hover{transform:translateY(-6px)}
+.design-image{height:320px;position:relative;cursor:pointer;overflow:hidden}
+.design-image img{height:100%;transition:.4s}
+.design-card:hover .design-image img{transform:scale(1.06)}
+.design-number{
+ position:absolute;top:12px;left:12px;
+ background:var(--gold);padding:7px 11px;border-radius:20px;font-size:10px
+}
+.design-info{padding:16px}
+.design-info h3{font:600 20px 'Playfair Display';color:var(--wine)}
+.design-info p{font-size:11px;color:#947d7b;margin:5px 0 12px}
+.design-bottom{display:flex;justify-content:space-between;align-items:center}
+.design-price{font-size:12px;color:var(--wine);font-weight:600}
+.view-btn{border:0;background:#f5e8e3;color:var(--wine);padding:9px 13px;border-radius:20px;font-size:10px}
+.empty{text-align:center;padding:40px;grid-column:1/-1}
+
+/* =====================================
+   7. PROMOTIONAL BANNER
+===================================== */
+.banner{
+ padding:65px 20px;text-align:center;color:white;
+ background:linear-gradient(100deg,#351020,#701c38)
+}
+.banner h2{font:700 38px 'Playfair Display';margin-bottom:12px}
+.banner p{font-size:12px;color:#efdce0;margin-bottom:22px}
+
+/* =====================================
+   8. BOOKING FORM
+===================================== */
+.booking-grid{
+ display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center
+}
+.booking-info h2{
+ font:700 40px 'Playfair Display';color:var(--wine);margin:15px 0
+}
+.booking-info p{font-size:13px;color:#8c7373;line-height:2}
+.booking-form{
+ background:white;padding:28px;border-radius:17px;
+ box-shadow:0 8px 35px #3e162010
+}
+.booking-form h3{font:600 25px 'Playfair Display';color:var(--wine);margin-bottom:20px}
+.field{margin-bottom:14px}
+.field label{font-size:11px;display:block;margin-bottom:6px}
+.field input,.field select,.field textarea{
+ width:100%;padding:12px;border:1px solid #e6d6d0;
+ border-radius:8px;outline:none;font:12px Poppins;background:#fffdfa
+}
+.field textarea{min-height:75px;resize:vertical}
+.full-btn{
+ width:100%;padding:14px;border:0;border-radius:8px;
+ background:var(--wine);color:white;font-weight:600
+}
+
+/* =====================================
+   9. PAYMENT SECTION
+===================================== */
+.payment-card{
+ max-width:750px;margin:30px auto;padding:30px;
+ background:white;border-radius:18px;text-align:center;
+ box-shadow:0 8px 35px #3e162010
+}
+.payment-card h3{font:600 27px 'Playfair Display';color:var(--wine)}
+.payment-card p{font-size:12px;color:#917a78;margin:12px 0 20px}
+.payment-buttons{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.pay-btn{padding:13px 20px;border:0;border-radius:8px;background:#14834c;color:white;font-size:12px}
+.pay-btn.razor{background:#2855a3}
+.pay-note{font-size:10px!important;color:#a18a85!important}
+
+/* =====================================
+   10. FOOTER
+===================================== */
+footer{background:#260d18;color:white;padding:50px 0 20px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}
+footer h3{font:600 23px 'Playfair Display';color:var(--gold);margin-bottom:13px}
+footer p,footer a{font-size:11px;color:#d6c0c3;line-height:2}
+footer ul{list-style:none}
+.copyright{
+ border-top:1px solid #ffffff20;text-align:center;
+ margin-top:30px;padding-top:18px;font-size:10px;color:#b9a1a6
+}
+
+/* =====================================
+   11. IMAGE POPUP MODAL
+===================================== */
+.modal{
+ position:fixed;inset:0;background:#180710ed;z-index:2000;
+ display:none;align-items:center;justify-content:center;padding:20px
+}
+.modal.show{display:flex}
+.modal-content{
+ background:var(--cream);width:min(850px,100%);
+ border-radius:15px;overflow:hidden;position:relative;
+ display:grid;grid-template-columns:1fr 1fr;max-height:90vh
+}
+.modal-content img{height:100%;min-height:350px}
+.modal-details{padding:30px;align-self:center}
+.modal-details h2{font:700 30px 'Playfair Display';color:var(--wine)}
+.modal-details p{font-size:12px;line-height:2;color:#866f70;margin:15px 0}
+.close-modal{
+ position:absolute;right:12px;top:12px;
+ width:35px;height:35px;border:0;border-radius:50%;
+ background:var(--wine);color:white;font-size:20px;z-index:3
+}
+.whatsapp-float{
+ position:fixed;bottom:20px;right:20px;z-index:999;
+ background:#20b968;color:white;padding:14px 18px;
+ border-radius:40px;font-size:12px
+}
+
+/* =====================================
+   12. MOBILE RESPONSIVE DESIGN
+===================================== */
+@media(max-width:900px){
+ .category-grid{grid-template-columns:repeat(3,1fr)}
+}
+@media(max-width:650px){
+ .navbar{min-height:70px}
+ .brand h2{font-size:19px}
+ .menu-toggle{display:block}
+ .nav-btn{display:none}
+ .nav-links{
+  display:none;position:absolute;top:70px;left:0;width:100%;
+  background:var(--cream);padding:18px;
+  flex-direction:column;align-items:stretch
+ }
+ .nav-links.open{display:flex}
+ .nav-links a{padding:8px}
+ .hero{min-height:520px}
+ .hero-content{padding:65px 0}
+ .intro-grid,.booking-grid{grid-template-columns:1fr}
+ .intro-image img{height:310px}
+ .intro-text h2,.booking-info h2{font-size:33px}
+ .category-grid{grid-template-columns:repeat(2,1fr)}
+ .category-card img{height:150px}
+ .gallery-grid{grid-template-columns:repeat(2,1fr);gap:12px}
+ .design-image{height:230px}
+ .design-info{padding:11px}
+ .design-info h3{font-size:16px}
+ .view-btn{padding:7px}
+ .footer-grid{grid-template-columns:1fr}
+ .modal-content{grid-template-columns:1fr;overflow-y:auto}
+ .modal-content img{height:260px;min-height:0}
+ .modal-details{padding:20px}
+ .banner h2{font-size:29px}
+}
+@media(max-width:390px){
+ .gallery-grid{grid-template-columns:1fr}
+ .design-image{height:300px}
+}
+
+/* =====================================
+   PAYMENT QR SECTION STYLES
+===================================== */
+.payment-layout{
+ display:grid;grid-template-columns:1.15fr .85fr;
+ gap:35px;align-items:center;text-align:left;
+}
+.payment-copy h3{
+ font:700 30px 'Playfair Display';color:var(--dark);margin:12px 0;
+}
+.payment-copy>p{font-size:13px;line-height:1.9;color:#765e64}
+.upi-id-box{
+ margin:22px 0;padding:16px;border:1px solid #eadbc9;
+ border-radius:14px;background:#fffaf4;display:flex;
+ align-items:center;gap:12px;flex-wrap:wrap;
+}
+.upi-id-box span{width:100%;font-size:11px;color:#876d73}
+.upi-id-box strong{font-size:15px;color:var(--wine);overflow-wrap:anywhere}
+.copy-upi-btn{
+ border:0;border-radius:20px;background:var(--wine);color:white;
+ padding:9px 14px;font-size:11px;
+}
+.qr-panel{
+ background:white;border:1px solid #eadbc9;border-radius:18px;
+ padding:24px;text-align:center;
+}
+.qr-panel h3{font:700 25px 'Playfair Display';color:var(--dark)}
+.qr-panel p{font-size:11px;color:#876d73;line-height:1.7;margin:8px 0 16px}
+.payment-qr{
+ width:min(100%,310px);height:auto;aspect-ratio:1;
+ object-fit:contain;margin:0 auto 14px;border-radius:12px;
+ background:#111;padding:5px;
+}
+.qr-upi-label{font-size:13px;color:var(--wine);overflow-wrap:anywhere}
+.payment-copy .payment-buttons{justify-content:flex-start}
+.payment-copy .pay-note{margin-top:16px;font-size:11px}
+@media(max-width:700px){
+ .payment-layout{grid-template-columns:1fr}
+ .payment-copy h3{font-size:26px}
+ .qr-panel{padding:18px}
+}
+\n</style>
+</head>
+
+<body>
+
+<!-- =====================================
+     13. WEBSITE HEADER AND LOGO
+===================================== -->
+<header>
+ <div class="container navbar">
+
+  <a href="#home" class="brand">
+   <!-- Yahan apna logo image laga sakte ho -->
+   <div class="logo" id="logoBox">AS</div>
+   <div>
+    <h2>ArtsBySapana</h2>
+    <small>PREMIUM MEHNDI STUDIO</small>
+   </div>
+  </a>
+
+  <!-- Mobile menu button -->
+  <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+  <nav class="nav-links" id="navLinks">
+   <a href="#home" onclick="closeMenu()">Home</a>
+   <a href="#about" onclick="closeMenu()">About</a>
+   <a href="#categories" onclick="closeMenu()">Categories</a>
+   <a href="#designs" onclick="closeMenu()">Gallery</a>
+   <a href="#booking" onclick="closeMenu()">Booking</a>
+   <a href="#payment" onclick="closeMenu()">Payment</a>
+  </nav>
+
+  <a href="#booking" class="nav-btn">Book Appointment</a>
+ </div>
+</header>
+
+<!-- =====================================
+     14. HERO SECTION
+===================================== -->
+<section class="hero" id="home">
+ <div class="container">
+  <div class="hero-content">
+   <span class="hero-tag">✦ ART THAT TELLS A STORY ✦</span>
+   <h1>Every Hand<br>Deserves <em>Beautiful Art.</em></h1>
+   <p>
+    Discover beautiful mehndi designs crafted with creativity,
+    passion and love. From simple elegance to breathtaking
+    bridal artistry, make every occasion unforgettable.
+   </p>
+   <div class="hero-actions">
+    <a class="primary-btn" href="#designs">Explore Designs ↗</a>
+    <a class="outline-btn" href="#booking">Book Your Design</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- =====================================
+     15. ABOUT SECTION
+===================================== -->
+<section class="section" id="about">
+ <div class="container intro-grid">
+  <div class="intro-image">
+   <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=85" alt="Mehndi artistry">
+  </div>
+  <div class="intro-text">
+   <span class="hero-tag">WELCOME TO ARTSBYSAPANA</span>
+   <h2>Where Tradition Meets Creativity</h2>
+   <p>
+    At ArtsBySapana, every design is created with love,
+    patience and artistic detail. Explore Arabic, bridal,
+    traditional and modern mehndi designs for every occasion.
+   </p>
+   <div class="stats">
+    <div><strong>25+</strong><span>Design Samples</span></div>
+    <div><strong>05</strong><span>Categories</span></div>
+    <div><strong>100%</strong><span>Creative Art</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- =====================================
+     16. CATEGORY SECTION
+===================================== -->
+<section class="section" id="categories">
+ <div class="container">
+  <div class="section-title">
+   <span>FIND YOUR STYLE</span>
+   <h2>Explore Our Categories</h2>
+   <p>Select a category to explore its designs.</p>
+  </div>
+  <div class="category-grid" id="categoryGrid"></div>
+ </div>
+</section>
+
+<!-- =====================================
+     17. MEHNDI GALLERY
+===================================== -->
+<section class="section gallery-section" id="designs">
+ <div class="container">
+  <div class="section-title">
+   <span>OUR COLLECTION</span>
+   <h2>Mehndi Design Gallery</h2>
+   <p>Choose your favourite design.</p>
+  </div>
+
+  <!-- Search bar: Design name se search karne ke liye -->
+  <input class="search-box" id="searchInput"
+   placeholder="⌕ Search Mehndi Designs..."
+   oninput="renderGallery()">
+
+  <!-- Category filter buttons -->
+  <div class="filters" id="filters"></div>
+
+  <!-- JavaScript yahan 25 design cards show karega -->
+  <div class="gallery-grid" id="galleryGrid"></div>
+ </div>
+</section>
+
+<!-- =====================================
+     18. PROMOTIONAL BANNER
+===================================== -->
+<section class="banner">
+ <div class="container">
+  <h2>Make Your Special Day Beautiful</h2>
+  <p>Beautiful designs. Special memories. Artistic perfection.</p>
+  <a href="#booking" class="primary-btn"
+   style="background:var(--gold);color:#301722">
+   Book Your Appointment ↗
+  </a>
+ </div>
+</section>
+
+<!-- =====================================
+     19. BOOKING FORM
+===================================== -->
+<section class="section" id="booking">
+ <div class="container booking-grid">
+
+  <div class="booking-info">
+   <span class="hero-tag">LET'S CREATE SOMETHING BEAUTIFUL</span>
+   <h2>Book Your Mehndi Appointment</h2>
+   <p>
+    Select your favourite design, share your occasion
+    and send your booking request directly to ArtsBySapana.
+   </p>
+   <br>
+   <p>✦ Bridal & Wedding Mehndi</p>
+   <p>✦ Party & Festival Mehndi</p>
+   <p>✦ Custom Mehndi Designs</p>
+  </div>
+
+  <form class="booking-form" id="bookingForm">
+   <h3>Booking Details</h3>
+
+   <div class="field">
+    <label>Your Name</label>
+    <input id="customerName" required placeholder="Enter your name">
+   </div>
+
+   <div class="field">
+    <label>Phone Number</label>
+    <input id="customerPhone" type="tel" required placeholder="Your phone number">
+   </div>
+
+   <div class="field">
+    <label>Select Design</label>
+    <select id="bookingDesign">
+     <option>Arabic Mehndi</option>
+     <option>Bridal Mehndi</option>
+     <option>Mandala Mehndi</option>
+     <option>Jewellery Mehndi</option>
+     <option>Simple Mehndi</option>
+    </select>
+   </div>
+
+   <div class="field">
+    <label>Appointment Date</label>
+    <input type="date" id="bookingDate" required>
+   </div>
+
+   <div class="field">
+    <label>Additional Message</label>
+    <textarea id="bookingMessage" placeholder="Tell us about your occasion"></textarea>
+   </div>
+
+   <button type="submit" class="full-btn">
+    Send Booking on WhatsApp ↗
+   </button>
+  </form>
+ </div>
+</section>
+
+<!-- =====================================
+     20. PAYMENT OPTIONS + UPI QR CODE
+===================================== -->
+<section class="section" id="payment" style="background:#f7eeea">
+ <div class="container">
+  <div class="section-title">
+   <span>SECURE & SIMPLE</span>
+   <h2>Payment Options</h2>
+   <p>Confirm your booking details and amount before making payment.</p>
+  </div>
+
+  <div class="payment-card payment-layout">
+   <div class="payment-copy">
+    <span class="hero-tag">BOOKING CONFIRMATION</span>
+    <h3>Advance Payment Required</h3>
+    <p>
+     A small advance payment is required to confirm your booking.
+     Please scan the QR code or use our UPI ID to complete the
+     advance payment. Your appointment will be confirmed once
+     the payment is verified.
+    </p>
+
+    <div class="upi-id-box">
+     <span>Our UPI ID</span>
+     <strong id="upiIdText">9996172934@ptaxis</strong>
+     <button type="button" class="copy-upi-btn" onclick="copyUPI()">Copy UPI ID</button>
+    </div>
+
+    <div class="payment-buttons">
+     <button class="pay-btn" type="button" onclick="payUPI()">Pay with UPI ↗</button>
+     <button class="pay-btn razor" type="button" onclick="payRazorpay()">Pay with Razorpay ↗</button>
+    </div>
+
+    <p class="pay-note">
+     Please check the UPI recipient name and amount in your payment app
+     before completing the transaction. Keep your payment confirmation
+     for reference.
+    </p>
+   </div>
+
+   <div class="qr-panel">
+    <h3>Scan & Pay</h3>
+    <p>Scan this QR code using any supported UPI payment app.</p>
+    <img class="payment-qr" src="/logo/payment/pyment.jpeg" alt="ArtsBySapana UPI payment QR code">
+    <strong class="qr-upi-label">9996172934@ptaxis</strong>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- =====================================
+     21. FOOTER
+===================================== -->
+<footer id="contact">
+ <div class="container">
+  <div class="footer-grid">
+   <div>
+    <h3>ArtsBySapana</h3>
+    <p>Creating beautiful mehndi memories with creativity,
+    tradition and love.</p>
+   </div>
+
+   <div>
+    <h3>Quick Links</h3>
+    <ul>
+     <li><a href="#home">Home</a></li>
+     <li><a href="#categories">Categories</a></li>
+     <li><a href="#designs">Gallery</a></li>
+     <li><a href="#booking">Booking</a></li>
+    </ul>
+   </div>
+
+   <div>
+    <h3>Contact</h3>
+    <p>WhatsApp: Contact for booking</p>
+    <p>Instagram: ArtsBySapana</p>
+    <p>Location: Gulab Nagar , jagadhri ,Yamunanagar</p>
+   </div>
+  </div>
+
+  <div class="copyright">
+   © 2027 ArtsBySapana. All Rights Reserved.
+   <br>Designed with ♥ for beautiful mehndi artistry.
+  </div>
+ </div>
+</footer>
+
+<!-- Floating WhatsApp button -->
+<a href="#" class="whatsapp-float" id="whatsappFloat">
+ ☏ WhatsApp Order
+</a>
+
+<!-- =====================================
+     22. DESIGN IMAGE POPUP
+===================================== -->
+<div class="modal" id="designModal" onclick="closeModal(event)">
+ <div class="modal-content">
+  <button class="close-modal" onclick="hideModal()">×</button>
+  <img id="modalImage" src="" alt="Mehndi design">
+
+  <div class="modal-details">
+   <span class="hero-tag" id="modalCategory"></span>
+   <h2 id="modalTitle"></h2>
+   <p id="modalDescription"></p>
+   <p id="modalPrice" style="font-weight:600;color:#65152e"></p>
+   <button class="primary-btn" onclick="bookSelected()">
+    Book This Design ↗
+   </button>
+  </div>
+ </div>
+</div>
+
+<script>
+
+/* =========================================
+   23. MAIN WEBSITE SETTINGS
+   Important details yahan change karna hai.
+========================================= */
+
+const SETTINGS = {
+
+ // Dono WhatsApp numbers country code ke saath
+ whatsappNumbers: [
+  "917082289574",
+  "919996172934"
+ ],
+
+ // Apni real UPI ID yahan add karna
+ upiId: "9996172934@ptaxis",
+
+ // Payment account ka naam
+ upiName: "ArtsBySapana",
+
+ // Razorpay se generate kiya hua payment link
+ razorpayLink: "https://rzp.io/l/YOUR-PAYMENT-LINK",
+
+ // Apne logo ka image URL yahan lagana
+ logo: ""
+};
+
+
+/* =========================================
+   24. CATEGORY DATA
+   Har category ke andar 5 designs hain.
+========================================= */
+
+/* =========================================
+   25 UNIQUE MEHNDI DESIGN IMAGES
+========================================= */
+
+const categories = [
+  {
+    name: "Arabic Mehndi",
+    desc: "Elegant Arabic patterns",
+    image: "https://images.pexels.com/photos/27151466/pexels-photo-27151466.jpeg?auto=compress&cs=tinysrgb&w=900"
+  },
+  {
+    name: "Bridal Mehndi",
+    desc: "Beautiful wedding designs",
+    image: "https://images.pexels.com/photos/29169303/pexels-photo-29169303.jpeg?auto=compress&cs=tinysrgb&w=900"
+  },
+  {
+    name: "Jewellery Mehndi",
+    desc: "Traditional jewellery-inspired art",
+    image: "https://images.pexels.com/photos/29822912/pexels-photo-29822912.jpeg?auto=compress&cs=tinysrgb&w=900"
+  },
+  {
+    name: "Mandala Mehndi",
+    desc: "Intricate circular patterns",
+    image: "https://images.pexels.com/photos/40519157/pexels-photo-40519157.jpeg?auto=compress&cs=tinysrgb&w=900"
+  },
+  {
+    name: "Simple Mehndi",
+    desc: "Minimal and elegant",
+    image: "https://images.pexels.com/photos/12584788/pexels-photo-12584788.jpeg?auto=compress&cs=tinysrgb&w=900"
+  }
+];
+
+const designData = [
+   { id: 1, category: 'Arabic Mehndi', title: 'Arabic Floral Trail', image: 'https://images.pexels.com/photos/27151466/pexels-photo-27151466.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this arabic floral trail from our Arabic Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+   { id: 2, category: 'Arabic Mehndi', title: 'Bold Paisley Flow', image: 'https://images.pexels.com/photos/29092945/pexels-photo-29092945.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this bold paisley flow from our Arabic Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+   { id: 3, category: 'Arabic Mehndi', title: 'Diagonal Leaf Pattern', image: 'https://images.pexels.com/photos/5602770/pexels-photo-5602770.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this diagonal leaf pattern from our Arabic Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+   { id: 4, category: 'Arabic Mehndi', title: 'Arabic Rose Vine', image: 'https://images.pexels.com/photos/5309023/pexels-photo-5309023.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this arabic rose vine from our Arabic Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+   { id: 5, category: 'Arabic Mehndi', title: 'Gulf Style Motifs', image: 'https://images.pexels.com/photos/36834143/pexels-photo-36834143.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this gulf style motifs from our Arabic Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+   { id: 6, category: 'Bridal Mehndi', title: 'Royal Full-Hand Bridal', image: 'https://images.pexels.com/photos/29169303/pexels-photo-29169303.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this royal full-hand bridal from our Bridal Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+   { id: 7, category: 'Bridal Mehndi', title: 'Intricate Wedding Hands', image: 'https://images.pexels.com/photos/38147796/pexels-photo-38147796.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this intricate wedding hands from our Bridal Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+   { id: 8, category: 'Bridal Mehndi', title: 'Bridal Arm Artistry', image: 'https://images.pexels.com/photos/35490959/pexels-photo-35490959.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this bridal arm artistry from our Bridal Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+   { id: 9, category: 'Bridal Mehndi', title: 'Traditional Bride Mehndi', image: 'https://images.pexels.com/photos/35500957/pexels-photo-35500957.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this traditional bride mehndi from our Bridal Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+   { id: 10, category: 'Bridal Mehndi', title: 'Elegant Wedding Henna', image: 'https://images.pexels.com/photos/36822652/pexels-photo-36822652.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this elegant wedding henna from our Bridal Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+   { id: 11, category: 'Jewellery Mehndi', title: 'Haathphool Mehndi', image: 'https://images.pexels.com/photos/29822912/pexels-photo-29822912.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this haathphool mehndi from our Jewellery Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+   { id: 12, category: 'Jewellery Mehndi', title: 'Ring Chain Pattern', image: 'https://images.pexels.com/photos/33557600/pexels-photo-33557600.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this ring chain pattern from our Jewellery Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+   { id: 13, category: 'Jewellery Mehndi', title: 'Bracelet Style Mehndi', image: 'https://images.pexels.com/photos/31469724/pexels-photo-31469724.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this bracelet style mehndi from our Jewellery Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+   { id: 14, category: 'Jewellery Mehndi', title: 'Gold Ring Mehndi', image: 'https://images.pexels.com/photos/34154432/pexels-photo-34154432.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this gold ring mehndi from our Jewellery Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+   { id: 15, category: 'Jewellery Mehndi', title: 'Jewellery Fusion Art', image: 'https://images.pexels.com/photos/37236497/pexels-photo-37236497.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this jewellery fusion art from our Jewellery Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+   { id: 16, category: 'Mandala Mehndi', title: 'Circular Lotus Mandala', image: 'https://images.pexels.com/photos/40519157/pexels-photo-40519157.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this circular lotus mandala from our Mandala Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+   { id: 17, category: 'Mandala Mehndi', title: 'Bold Palm Mandala', image: 'https://images.pexels.com/photos/33452609/pexels-photo-33452609.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this bold palm mandala from our Mandala Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+   { id: 18, category: 'Mandala Mehndi', title: 'Layered Floral Mandala', image: 'https://images.pexels.com/photos/36581308/pexels-photo-36581308.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this layered floral mandala from our Mandala Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+   { id: 19, category: 'Mandala Mehndi', title: 'Geometric Mandala Art', image: 'https://images.pexels.com/photos/18380548/pexels-photo-18380548.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this geometric mandala art from our Mandala Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+   { id: 20, category: 'Mandala Mehndi', title: 'Wrist Mandala Motif', image: 'https://images.pexels.com/photos/38147800/pexels-photo-38147800.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this wrist mandala motif from our Mandala Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+   { id: 21, category: 'Simple Mehndi', title: 'Minimal Floral Vine', image: 'https://images.pexels.com/photos/12584788/pexels-photo-12584788.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this minimal floral vine from our Simple Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+   { id: 22, category: 'Simple Mehndi', title: 'Easy Finger Trail', image: 'https://images.pexels.com/photos/5602782/pexels-photo-5602782.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this easy finger trail from our Simple Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+   { id: 23, category: 'Simple Mehndi', title: 'Small Palm Flower', image: 'https://images.pexels.com/photos/12872538/pexels-photo-12872538.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this small palm flower from our Simple Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+   { id: 24, category: 'Simple Mehndi', title: 'Delicate Backhand', image: 'https://images.pexels.com/photos/12606670/pexels-photo-12606670.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this delicate backhand from our Simple Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" },
+   { id: 25, category: 'Simple Mehndi', title: 'Minimal Leaf Pattern', image: 'https://images.pexels.com/photos/29169324/pexels-photo-29169324.jpeg?auto=compress&cs=tinysrgb&w=900', description: 'Explore this minimal leaf pattern from our Simple Mehndi collection. Contact ArtsBySapana for booking and availability.', price: "Price on request" }
+];
+
+// Current selected filter aur design
+let currentFilter = "All";
+let selectedDesign = null;
+
+
+/* =========================================
+   27. LOGO SETUP
+========================================= */
+
+// Agar logo URL diya hai toh AS ki jagah image dikhegi
+if(SETTINGS.logo){
+ document.getElementById("logoBox").innerHTML =
+ `<img src="${SETTINGS.logo}" alt="ArtsBySapana Logo">`;
+}
+
+
+/* =========================================
+   28. MOBILE MENU FUNCTIONS
+========================================= */
+
+// Mobile par menu open/close karna
+function toggleMenu(){
+ document.getElementById("navLinks").classList.toggle("open");
+}
+
+// Link click karne ke baad menu close karna
+function closeMenu(){
+ document.getElementById("navLinks").classList.remove("open");
+}
+
+
+/* =========================================
+   29. CATEGORY CARDS SHOW KARNA
+========================================= */
+
+function renderCategories(){
+
+ const grid=document.getElementById("categoryGrid");
+
+ grid.innerHTML=categories.map(cat=>`
+
+  <div class="category-card" onclick="selectCategory('${cat.name}')">
+
+   <img src="${cat.image}" alt="${cat.name}" loading="lazy">
+
+   <h3>${cat.name}</h3>
+
+   <p>Explore 5 beautiful designs ↗</p>
+
+  </div>
+
+ `).join("");
+
+}
+
+
+/* =========================================
+   30. FILTER BUTTONS CREATE KARNA
+========================================= */
+
+function renderFilters(){
+
+ const all=["All",...categories.map(c=>c.name)];
+
+ document.getElementById("filters").innerHTML=all.map(name=>`
+
+  <button class="filter-btn ${currentFilter===name?'active':''}"
+   onclick="setFilter('${name}')">
+
+   ${name}
+
+  </button>
+
+ `).join("");
+
+}
+
+
+// Selected category ko update karna
+function setFilter(name){
+
+ currentFilter=name;
+
+ renderFilters();
+
+ renderGallery();
+
+}
+
+
+// Category card click hone par gallery kholna
+function selectCategory(name){
+
+ currentFilter=name;
+
+ renderFilters();
+
+ renderGallery();
+
+ document.getElementById("designs").scrollIntoView({
+  behavior:"smooth"
+ });
+
+}
+
+
+/* =========================================
+   31. GALLERY RENDER FUNCTION
+========================================= */
+
+function renderGallery(){
+
+ // Search box se user ka text lena
+ const search=document.getElementById("searchInput").value.toLowerCase();
+
+ // Category aur search ke according designs filter karna
+ const filtered=designData.filter(item=>{
+
+  const matchesCategory=
+   currentFilter==="All" || item.category===currentFilter;
+
+  const matchesSearch=
+   (item.title+" "+item.category).toLowerCase().includes(search);
+
+  return matchesCategory && matchesSearch;
+
+ });
+
+ const grid=document.getElementById("galleryGrid");
+
+ // Agar koi design nahi milta
+ if(!filtered.length){
+
+  grid.innerHTML='<div class="empty">No designs found.</div>';
+
+  return;
+
+ }
+
+ // Filtered designs ke cards banana
+ grid.innerHTML=filtered.map(item=>`
+
+  <div class="design-card">
+
+   <div class="design-image" onclick="showDesign(${item.id})">
+
+    <img src="${item.image}" alt="${item.title}" loading="lazy">
+
+    <span class="design-number">
+     DESIGN #${String(item.id).padStart(2,"0")}
+    </span>
+
+   </div>
+
+   <div class="design-info">
+
+    <h3>${item.title}</h3>
+
+    <p>${item.category}</p>
+
+    <div class="design-bottom">
+
+     <span class="design-price">${item.price}</span>
+
+     <button class="view-btn" onclick="showDesign(${item.id})">
+      View Design ↗
+     </button>
+
+    </div>
+
+   </div>
+
+  </div>
+
+ `).join("");
+
+}
+
+
+/* =========================================
+   32. IMAGE POPUP FUNCTIONS
+========================================= */
+
+// Kisi image par click karne par details show karna
+function showDesign(id){
+
+ selectedDesign=designData.find(d=>d.id===id);
+
+ if(!selectedDesign)return;
+
+ document.getElementById("modalImage").src=selectedDesign.image;
+
+ document.getElementById("modalTitle").textContent=selectedDesign.title;
+
+ document.getElementById("modalCategory").textContent=selectedDesign.category;
+
+ document.getElementById("modalDescription").textContent=selectedDesign.description;
+
+ document.getElementById("modalPrice").textContent=selectedDesign.price;
+
+ document.getElementById("designModal").classList.add("show");
+
+ document.body.style.overflow="hidden";
+
+}
+
+
+// Popup close karna
+function hideModal(){
+
+ document.getElementById("designModal").classList.remove("show");
+
+ document.body.style.overflow="";
+
+}
+
+function closeModal(event){
+
+ if(event.target.id==="designModal")hideModal();
+
+}
+
+
+// Selected design ko booking form mein set karna
+function bookSelected(){
+
+ if(!selectedDesign)return;
+
+ hideModal();
+
+ document.getElementById("bookingDesign").value=selectedDesign.category;
+
+ document.getElementById("booking").scrollIntoView({
+  behavior:"smooth"
+ });
+
+}
+
+
+/* =========================================
+   33. WHATSAPP ORDER SYSTEM
+   Dono numbers ke liye alag chat links.
+========================================= */
+
+// Dono numbers par WhatsApp chat open karne ki koshish
+function sendWhatsAppOrder(message){
+
+ const numbers=SETTINGS.whatsappNumbers;
+
+ // Check karna ki numbers configured hain ya nahi
+ const validNumbers=numbers.filter(number=>
+  /^91[0-9]{10}$/.test(number)
+ );
+
+ if(validNumbers.length===0){
+
+  alert("Please check your WhatsApp numbers in SETTINGS.");
+
+  return;
+
+ }
+
+ // WhatsApp message ko URL format mein convert karna
+ const encodedMessage=encodeURIComponent(message);
+
+ // Dono WhatsApp numbers ke links create karna
+ const links=validNumbers.map(number=>
+  `https://wa.me/${number}?text=${encodedMessage}`
+ );
+
+ /*
+   Browser popup restriction ki wajah se multiple
+   tabs block ho sakte hain. Isliye dono direct links
+   user ko confirmation ke liye dikhaye jaate hain.
+ */
+
+ const openBoth=confirm(
+  "OK dabane par pehle WhatsApp number ki chat khulegi. " +
+  "Doosre number par chat kholne ke liye agla confirmation aayega."
+ );
+
+ if(!openBoth)return;
+
+ window.open(links[0],"_blank");
+
+ if(links.length>1){
+
+  setTimeout(()=>{
+
+   const second=confirm(
+    "Kya aap doosre WhatsApp number par bhi order bhejna chahte hain?"
+   );
+
+   if(second){
+    window.open(links[1],"_blank");
+   }
+
+  },700);
+
+ }
+
+}
+
+
+/* =========================================
+   34. BOOKING FORM SUBMISSION
+========================================= */
+
+document.getElementById("bookingForm").addEventListener("submit",function(e){
+
+ // Default form reload rokna
+ e.preventDefault();
+
+ // Form se customer details lena
+ const name=document.getElementById("customerName").value.trim();
+
+ const phone=document.getElementById("customerPhone").value.trim();
+
+ const design=document.getElementById("bookingDesign").value;
+
+ const date=document.getElementById("bookingDate").value;
+
+ const message=document.getElementById("bookingMessage").value.trim();
+
+ // WhatsApp par bhejne wala booking message
+ const orderMessage=
+ `Hello ArtsBySapana!
+
+ NEW MEHNDI BOOKING
+
+ Customer Name: ${name}
+ Customer Phone: ${phone}
+ Selected Design: ${design}
+ Appointment Date: ${date}
+ Additional Message: ${message}
+
+ Please contact me to confirm my booking.
+
+ Thank you!`;
+
+ // Dono WhatsApp contacts ke liye chat links open karna
+ sendWhatsAppOrder(orderMessage);
+
+});
+
+
+/* =========================================
+   35. FLOATING WHATSAPP BUTTON
+========================================= */
+
+// Pehle number par quick WhatsApp chat
+document.getElementById("whatsappFloat").href=
+ `https://wa.me/${SETTINGS.whatsappNumbers[0]}`;
+
+
+/* =========================================
+   36. UPI PAYMENT FUNCTION
+========================================= */
+
+function payUPI(){
+
+ // Supplied UPI ID ke saath UPI payment app open karna
+ const upiURL=
+ `upi://pay?pa=${encodeURIComponent(SETTINGS.upiId)}`+
+ `&pn=${encodeURIComponent(SETTINGS.upiName)}`+
+ `&cu=INR`+
+ `&tn=${encodeURIComponent("ArtsBySapana booking advance")}`;
+
+ // Device par available UPI app ko open karne ki request
+ window.location.href=upiURL;
+
+}
+
+
+// UPI ID ko clipboard mein copy karna
+async function copyUPI(){
+
+ try{
+  await navigator.clipboard.writeText(SETTINGS.upiId);
+  alert("UPI ID copied: " + SETTINGS.upiId);
+ }catch(error){
+  // Clipboard permission na mile toh user ko UPI ID dikha dena
+  prompt("Copy this UPI ID:", SETTINGS.upiId);
+ }
+
+}
+
+
+/* =========================================
+   37. RAZORPAY PAYMENT FUNCTION
+========================================= */
+
+function payRazorpay(){
+
+ // Check karna ki actual Razorpay link add hai ya nahi
+ if(SETTINGS.razorpayLink.includes("YOUR-PAYMENT-LINK")){
+
+  alert("Please add your real Razorpay payment link.");
+
+  return;
+
+ }
+
+ // Razorpay payment page open karna
+ window.open(SETTINGS.razorpayLink,"_blank");
+
+}
+
+
+/* =========================================
+   38. WEBSITE INITIALIZATION
+   Page load hone par sab functions run honge.
+========================================= */
+
+renderCategories();
+
+renderFilters();
+
+renderGallery();
+
+</script>
+
+</body>
+</html>
